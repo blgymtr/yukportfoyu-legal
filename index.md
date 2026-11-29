@@ -69,4 +69,4 @@ We implement appropriate technical measures to protect your information. All dat
 We may update this Privacy Policy from time to time. We will notify you of any significant changes through the App. Continued use of the App after changes constitutes acceptance of the updated policy.
 12. Contact Us
 If you have questions about this Privacy Policy, please contact us at:
-Email: github.com/blgymtr
+Contact: [GitHub Issues](https://github.com/blgymtr/yukportfoyu-legal/issues)
